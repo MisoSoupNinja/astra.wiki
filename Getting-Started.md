@@ -1,0 +1,1 @@
+This github is the starter manual for our server **astra.net**. If you are unsure about something or want to contact staff, here's our Discord server: [https://discord.gg/95VRrWm](https://discord.gg/95VRrWm).
